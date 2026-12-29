@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+    <p>Fill in the details below to apply for a job.</p>
+
+    <h2>Personal Information</h2>
+
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+
+    <h2>Job Information</h2>
+
+    <label>Job Position:</label><br>
+    <select name="position">
+        <option value="">Select Position</option>
+        <option value="intern">Intern</option>
+        <option value="hr">HR Assistant</option>
+        <option value="manager">Event Manager</option>
+        <option value="coordinator">Event Coordinator</option>
+    </select><br><br>
+
+    <label>Work Experience:</label><br>
+    <select name="experience">
+        <option value="">Select Experience</option>
+        <option value="fresher">Fresher</option>
+        <option value="1-2">1-2 Years</option>
+        <option value="3-5">3-5 Years</option>
+        <option value="5+">Above 5 Years</option>
+    </select><br><br>
+
+    <label>Employment Type:</label><br>
+    <input type="radio" name="employment" value="fulltime"> Full Time
+    <input type="radio" name="employment" value="parttime"> Part Time
+    <input type="radio" name="employment" value="internship"> Internship
+
+    <h2>Education Details</h2>
+
+    <label>Highest Qualification:</label><br>
+    <select name="qualification">
+        <option value="">Select Qualification</option>
+        <option value="12th">12th</option>
+        <option value="diploma">Diploma</option>
+        <option value="btech">B.Tech</option>
+        <option value="degree">Bachelor's Degree</option>
+        <option value="masters">Master's Degree</option>
+    </select><br><br>
+
+    <label>College Name:</label><br>
+    <input type="text" name="college"><br><br>
+
+    <label>Skills:</label><br>
+    <input type="checkbox" name="skills" value="excel"> Excel
+    <input type="checkbox" name="skills" value="communication"> Communication
+    <input type="checkbox" name="skills" value="management"> Management
+    <input type="checkbox" name="skills" value="python"> Python
+
+    <h2>Additional Details</h2>
+
+    <label>Upload Resume:</label><br>
+    <input type="file" name="resume"><br><br>
+
+    <label>LinkedIn Profile:</label><br>
+    <input type="url" name="linkedin"><br><br>
+
+    <label>Expected Salary:</label><br>
+    <input type="number" name="salary"><br><br>
+
+    <label>Available From:</label><br>
+    <input type="date" name="availability"><br><br>
+
+    <input type="checkbox" name="confirmation" required>
+    I confirm that the information is correct.
+
+    <br><br>
+
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Clear Form">
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+    <style>
+        h1 {
+            text-align: center;
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form </h1>
+    <form>
+        <label>Student Name :</label><br>
+        <input type="text" name="StudentName">
+        <input type="text" >
+        <br>
+        <label>Email :</label><br>
+        <input type="email" name="Email">
+        <br>
+        <label>Password :</label><br>
+        <input type="password" name="password">
+        <br>
+        <label>Date of Birth:</label><br>
+        <input type="date" name="DOB">
+        <br>
+        <label>Gender :</label>
+        <input type="radio" ><placeholder>Male </placeholder> 
+        <input type="radio" ><placeholder>Female</placeholder> 
+        <br>
+        <label for="branch">Select Your Branch:</label>
+  
+        <select id="branch" name="branch" required>
+        <option value="" disabled selected>-- Select Branch --</option>
+        <option value="cse">Computer Science and Engineering (CSE)</option>
+        <option value="ece">Electronics and Communication Engineering (ECE)</option>
+        <option value="eee">Electrical and Electronics Engineering (EEE)</option>
+        <option value="mech">Mechanical Engineering (MECH)</option>
+        <option value="civil">Civil Engineering (CIVIL)</option>
+        <option value="it">Information Technology (IT)</option>
+        <option value="aiml">Artificial Intelligence & Machine Learning (AI & ML)</option>
+        <option value="ds">Data Science (DS)</option>
+         </select>
+         <br>
+         <label>City :</label>
+         <input type="text">
+         <br>
+         <button>submit</button>
+
+          
+        
+    </form>
+</body>
+</html>
